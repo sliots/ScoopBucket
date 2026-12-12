@@ -39,6 +39,7 @@ scoop install Sliots-ScoopBucket/<manifestname>
 | mygo-music                      | [MyGo Music](https://github.com/egoist/mygo-music) / 可通过插件扩展的原生本地音乐播放器                         |
 | codexPlusPlus                   | [Codex++](https://github.com/BigPizzaV3/CodexPlusPlus) / 统一管理 AI 编程 Agent 的本地网关与增强工具             |
 | sony-pmca-re                    | [Sony-PMCA-RE](https://github.com/ma1co/Sony-PMCA-RE) / Sony 相机 USB 工具，包含命令行版和图形界面               |
+| openuu                          | [OpenUU](https://github.com/onekb/OpenUU) / 开源远程桌面工具，支持单独显示远程应用窗口                           |
 
 ## 如何贡献新清单？
 
