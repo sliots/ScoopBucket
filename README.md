@@ -40,6 +40,8 @@ scoop install Sliots-ScoopBucket/<manifestname>
 | codexPlusPlus                   | [Codex++](https://github.com/BigPizzaV3/CodexPlusPlus) / 统一管理 AI 编程 Agent 的本地网关与增强工具             |
 | sony-pmca-re                    | [Sony-PMCA-RE](https://github.com/ma1co/Sony-PMCA-RE) / Sony 相机 USB 工具，包含命令行版和图形界面               |
 | openuu                          | [OpenUU](https://github.com/onekb/OpenUU) / 开源远程桌面工具，支持单独显示远程应用窗口                           |
+| dango-translator                | [团子翻译器](https://github.com/PantsuDango/Dango-Translator) / 完整版，支持屏幕 OCR、游戏文本和漫画翻译 |
+| honeycrisp                      | [Honeycrisp](https://github.com/DerekH-233/Honeycrisp) / Windows 版 Apple Music 下载器，支持无损音频、杜比全景声和音乐视频 |
 
 ## 如何贡献新清单？
 
